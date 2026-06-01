@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "E-Split",
+    "slug": "e-split",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3F1F81"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "web": {},
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
